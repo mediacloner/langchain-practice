@@ -1,0 +1,15 @@
+Currently, there is an abundance of vector store providers to choose from, each
+specializing in different capabilities. Your selection should depend on the critical
+requirements of your application, including multitenancy, metadata filtering capabili‐
+ties, performance, cost, and scalability.
+Although vector stores are niche databases built to manage vector data, there are a
+few disadvantages working with them:
+• Most vector stores are relatively new and may not stand the test of time.
+• Managing and optimizing vector stores can present a relatively steep learning
+curve.
+• Managing a separate database adds complexity to your application and may drain
+valuable resources.
+Fortunately, vector store capabilities have recently been extended to PostgreSQL (a
+popular open source relational database) via the pgvector extension. This enables
+you to use the same database you’re already familiar with and to power both your
+transactional tables (for instance your users table) as well as your vector search tables.
